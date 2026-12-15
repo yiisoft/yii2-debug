@@ -1093,12 +1093,6 @@ parameters:
 			path: src/models/timeline/DataProvider.php
 
 		-
-			message: '#^Strict comparison using \=\=\= between array and null will always evaluate to false\.$#'
-			identifier: identical.alwaysFalse
-			count: 1
-			path: src/models/timeline/DataProvider.php
-
-		-
 			message: '#^Access to an undefined property yii\\debug\\panels\\TimelinePanel\:\:\$models\.$#'
 			identifier: property.notFound
 			count: 1
@@ -2941,12 +2935,6 @@ parameters:
 			path: src/widgets/NavigationButton.php
 
 		-
-			message: '#^Call to method PHPUnit\\Framework\\Assert\:\:assertSame\(\) with ''resource'' and ''object'' will always evaluate to false\.$#'
-			identifier: method.impossibleType
-			count: 1
-			path: tests/FlattenExceptionTest.php
-
-		-
 			message: '#^Method yiiunit\\debug\\FlattenExceptionTest\:\:createException\(\) has no return type specified\.$#'
 			identifier: missingType.return
 			count: 1
@@ -3139,7 +3127,7 @@ parameters:
 			path: tests/router/controllers/BadController.php
 
 		-
-			message: '#^Method yiiunit\\debug\\router\\controllers\\BadController\:\:actions\(\) should return array\<array\{class\: class\-string, \.\.\.\}\|class\-string\> but returns array\{test\: ''Something not…''\}\.$#'
+			message: '#^Method yiiunit\\debug\\router\\controllers\\BadController\:\:actions\(\) should return array\<array\{class\?\: class\-string, __class\?\: class\-string, \.\.\.\}\|class\-string\> but returns array\{test\: ''Something not…''\}\.$#'
 			identifier: return.type
 			count: 1
 			path: tests/router/controllers/BadController.php
